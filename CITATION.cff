@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+type: software
+title: "HydSim–Abaqus Python interface and BP2 installation test"
+authors:
+  - family-names: "Wan"
+    given-names: "Yizhao"
+  - family-names: "Li"
+    given-names: "Chenglong"
+repository-code: "https://github.com/13280853281-art/hydsim-abaqus-interface"
+keywords:
+  - "gas hydrates"
+  - "coupled simulation"
+  - "HydSim"
+  - "Abaqus"
+  - "Python"
+  - "BP2"
